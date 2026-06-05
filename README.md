@@ -1,3 +1,4 @@
+<img width="3841" height="2160" alt="powershell_WGZwwXBywp" src="https://github.com/user-attachments/assets/f98c91ab-def9-454a-8d54-23df90e585db" />
 # MassWipe Secure Disk Formatter
 
 PowerShell GUI utility for securely wiping and formatting multiple client hard drives attached to a Windows bench system.
